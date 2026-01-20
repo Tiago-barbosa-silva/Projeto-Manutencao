@@ -188,5 +188,137 @@ textarea{
     
 }
 
+@media (max-width: 1100px){
+
+    header{
+        padding: 50px 10px;
+        justify-content: center;
+    }
+
+    main{
+        flex-direction: column;
+        gap: 100px;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .container-main{
+        width: 80%;
+        text-align: center;
+    }
+
+    .mario{
+        height: 300px;
+    }
+
+    img{
+        height: 120px;
+    }
+}
+
+@media (max-width: 740px){
+
+    .container-main{
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .btn-contato, .btn-form{
+        width: 180px;
+        height: 45px;
+        font-size: 15px;
+    }
+
+    .mario{
+        height: 250px;
+    }
+
+    img{
+        height: 100px;
+    }
+    
+}
+
+@media (max-width: 412px){
+
+    header{
+        padding: 70px 5px;
+        gap: 10px;
+        justify-content: center;
+
+        & button{
+            padding: 10px 5px;
+            
+        }
+    }
+
+    .container-main{
+        width: 90%;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    main{
+        height: 100%;
+        padding: 0;
+        gap: 0;
+    }
+
+    
+ .container-mario{
+        position: relative;
+        top: 150px;
+    }
+
+    img{
+        height: 100px;
+    }
+}
+
+@media (max-width: 320px){
+
+    header {
+        
+
+       & button {
+        font-size: 10px;
+        font-weight: 900;
+        padding: 10px 0;
+    }
+    }
+
+    .logo-header{
+        height: 60px;
+    }
+
+    .logo{
+        padding-bottom: 10px;
+        height: 100px;
+    }
+
+    .container-main{
+        font-size: 14px;
+    }
+
+    .btn-contato, .btn-form{
+        width: 150px;
+        height: 40px;
+        font-size: 13px;
+    }
+
+    .container-mario{
+        position: relative;
+        top: 100px;
+    }
+
+    .mario{
+        height: 250px;
+    }
+
+    img{
+        height: 80px;
+    }
+}
+
 
 
