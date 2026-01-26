@@ -60,7 +60,7 @@ header button:hover::after{
 
 
 .container-main{
-    height: 200px;
+    height: 300px;
    width: 30%; 
    color: white;
 }
@@ -197,7 +197,7 @@ textarea{
 
     main{
         flex-direction: column;
-        gap: 100px;
+        gap: 50px;
         height: auto;
         padding: 20px 0;
     }
@@ -216,6 +216,12 @@ textarea{
     }
 }
 
+@media (max-width: 1300px){
+    .container-main{
+        height: 300px;
+    }
+}
+
 @media (max-width: 740px){
 
     .container-main{
@@ -230,7 +236,7 @@ textarea{
     }
 
     .mario{
-        height: 250px;
+        height: 400px;
     }
 
     img{
@@ -239,7 +245,17 @@ textarea{
     
 }
 
-@media (max-width: 412px){
+@media (max-width: 531px){
+ header button{
+    padding :10px 5px;
+ }
+}
+
+
+
+
+
+@media (max-width: 441px){
 
     header{
         padding: 70px 5px;
@@ -275,14 +291,14 @@ textarea{
     }
 }
 
-@media (max-width: 320px){
+@media (max-width: 420px){
 
     header {
         
 
        & button {
-        font-size: 10px;
-        font-weight: 900;
+        font-size: 15px;
+        
         padding: 10px 0;
     }
     }
@@ -308,11 +324,11 @@ textarea{
 
     .container-mario{
         position: relative;
-        top: 100px;
+        top: 50px;
     }
 
     .mario{
-        height: 250px;
+        height: 350px;
     }
 
     img{
